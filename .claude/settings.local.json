@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan make:migration:*)",
+      "Bash(php artisan:*)",
+      "Bash(vendor/bin/pint:*)",
+      "Bash(dir \"C:\\laragon\\www\\capstone-church\\app\\Filament\")",
+      "Bash(cat:*)",
+      "Read(//c/Users/John Lester Legaspi/Pictures/Screenshots/**)",
+      "Bash(npm run build:*)",
+      "mcp__ide__executeCode",
+      "Bash(composer show:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(npm install:*)",
+      "Bash(php -l:*)",
+      "Bash(git add:*)",
+      "Bash(\"app/Http/Controllers/CancellationController.php\" )",
+      "Bash(\"app/Models/Booking.php\" )",
+      "Bash(\"app/Livewire/MyBookings.php\" )",
+      "Bash(\"app/Filament/Resources/Bookings/BookingResource.php\" )",
+      "Bash(\"app/Filament/Resources/Bookings/Tables/BookingsTable.php\" )",
+      "Bash(\"database/migrations/2025_10_26_184116_add_cancellation_request_fields_to_bookings_table.php\" )",
+      "Bash(\"resources/views/livewire/my-bookings.blade.php\" )",
+      "Bash(\"routes/web.php\")",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Implement 2-step cancellation request workflow\n\n- Parishioners can now request cancellation instead of immediate auto-cancel\n- Admins review and approve/reject cancellation requests with optional reasons\n- Added cancellation request modal in MyBookings Livewire component\n- Added admin actions in Filament booking resource to manage requests\n- Added navigation badge showing pending cancellations + pending bookings\n- Includes audit trail with timestamps and user tracking\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git checkout:*)",
+      "Bash(\"app/Filament/Resources/Users/UserResource.php\" )",
+      "Bash(\"app/Filament/Resources/SacramentConfigs/SacramentConfigResource.php\" )",
+      "Bash(\"app/Filament/Pages/Settings.php\")",
+      "Bash(git commit:*)",
+      "Bash(echo:*)",
+      "Bash(perl -pi -e:*)",
+      "Bash(mysql:*)",
+      "WebFetch(domain:filamentphp.com)",
+      "Bash(php -r:*)",
+      "Bash(composer run dev:*)",
+      "Bash(git revert:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
